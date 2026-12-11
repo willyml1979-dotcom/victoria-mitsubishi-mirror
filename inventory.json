@@ -1,10 +1,52 @@
 {
   "dealership": "Victoria Mitsubishi",
-  "generated_at": "2026-12-10T18:17:14",
-  "vehicle_count": 123,
+  "generated_at": "2026-12-10T19:18:59",
+  "vehicle_count": 127,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "All Used Vehicles",
+      "vin": "JA4AJ4AW6GZ606916",
+      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/20dea4557564.html",
+      "condition": "used"
+    },
+    {
+      "name": "All Used Vehicles",
+      "vin": "JA4AJ4AW6GZ606916",
+      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/2285d4dab343.html",
+      "condition": "used"
+    },
+    {
+      "name": "All Used Vehicles",
+      "vin": "JA4AJ4AW6GZ606916",
+      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/8cc72e2818b0.html",
+      "condition": "used"
+    },
+    {
+      "name": "All Used Vehicles",
+      "vin": "JA4AJ4AW6GZ606916",
+      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/8c8f80279589.html",
+      "condition": "used"
+    },
+    {
+      "name": "All Used Vehicles",
+      "vin": "JA4AJ4AW6GZ606916",
+      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/7693675abcba.html",
+      "condition": "used"
+    },
+    {
+      "name": "All Used Vehicles",
+      "vin": "JA4AJ4AW6GZ606916",
+      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/cc84b725abec.html",
+      "condition": "used"
+    },
+    {
+      "name": "All Used Vehicles",
+      "vin": "JA4AJ4AW6GZ606916",
+      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/585f1b41ef75.html",
+      "condition": "used"
+    },
     {
       "name": "Mitsubishi2026 Eclipse Cross GT S-AWC",
       "vin": "JA4ATVAA9TZ601689",
@@ -789,17 +831,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Jeep RENEGADE",
-      "vin": "ZACCJBBT0GPC73358",
-      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/20dea4557564.html",
-      "year": 2016,
-      "make": "Jeep",
-      "model": "RENEGADE",
-      "condition": "used",
-      "price": 10998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2016 Mitsubishi RVR",
       "vin": "JA4AJ4AW6GZ606916",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/c1b19eff0e01.html",
@@ -807,7 +838,18 @@
       "make": "Mitsubishi",
       "model": "RVR",
       "condition": "used",
-      "price": 17998.0,
+      "price": 12998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Chevrolet VOLT",
+      "vin": "1G1RA6S50HU216993",
+      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/ae9eb5c7eb5f.html",
+      "year": 2017,
+      "make": "Chevrolet",
+      "model": "VOLT",
+      "condition": "used",
+      "price": 12498.0,
       "price_currency": "CAD"
     },
     {
@@ -851,7 +893,7 @@
       "make": "Mitsubishi",
       "model": "RVR",
       "condition": "used",
-      "price": 18998.0,
+      "price": 17498.0,
       "price_currency": "CAD"
     },
     {
@@ -862,7 +904,7 @@
       "make": "BMW",
       "model": "X3",
       "condition": "used",
-      "price": 33798.0,
+      "price": 32998.0,
       "price_currency": "CAD"
     },
     {
@@ -872,17 +914,6 @@
       "year": 2022,
       "make": "Mitsubishi",
       "model": "OUTLANDER",
-      "condition": "used",
-      "price": 28998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Toyota CAMRY",
-      "vin": "4T1B21HK3NU017112",
-      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/585f1b41ef75.html",
-      "year": 2022,
-      "make": "Toyota",
-      "model": "CAMRY",
       "condition": "used",
       "price": 28998.0,
       "price_currency": "CAD"
@@ -906,7 +937,7 @@
       "make": "Chevrolet",
       "model": "TRAX",
       "condition": "used",
-      "price": 24498.0,
+      "price": 22498.0,
       "price_currency": "CAD"
     },
     {
@@ -939,7 +970,7 @@
       "make": "Mitsubishi",
       "model": "OUTLANDER",
       "condition": "used",
-      "price": 29998.0,
+      "price": 28998.0,
       "price_currency": "CAD"
     },
     {
@@ -954,25 +985,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mitsubishi OUTLANDER PHEV",
-      "vin": "JA4T5WA90RZ627685",
-      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/7693675abcba.html",
+      "name": "2024 Mitsubishi ECLIPSE CROSS",
+      "vin": "JA4ATVAA9RZ610658",
+      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/1d00715aa573.html",
       "year": 2024,
       "make": "Mitsubishi",
-      "model": "OUTLANDER PHEV",
+      "model": "ECLIPSE CROSS",
       "condition": "used",
-      "price": 42998.0,
+      "price": 25998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Toyota RAV4",
-      "vin": "2T35WRFV9RW209516",
-      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/cc84b725abec.html",
+      "name": "2024 Mitsubishi OUTLANDER",
+      "vin": "JA4J4UA89RZ615959",
+      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/eb3e2d4e0800.html",
       "year": 2024,
-      "make": "Toyota",
-      "model": "RAV4",
+      "make": "Mitsubishi",
+      "model": "OUTLANDER",
       "condition": "used",
-      "price": 46998.0,
+      "price": 27498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Mitsubishi MIRAGE",
+      "vin": "ML32AWHJ2RH012044",
+      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/16245663bf9c.html",
+      "year": 2024,
+      "make": "Mitsubishi",
+      "model": "MIRAGE",
+      "condition": "used",
+      "price": 17298.0,
       "price_currency": "CAD"
     },
     {
@@ -983,7 +1025,7 @@
       "make": "Kia",
       "model": "K4",
       "condition": "used",
-      "price": 19998.0,
+      "price": 17998.0,
       "price_currency": "CAD"
     },
     {
@@ -1009,39 +1051,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mitsubishi RVR",
-      "vin": "JA4AHUAU2SU603740",
-      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/2285d4dab343.html",
-      "year": 2025,
-      "make": "Mitsubishi",
-      "model": "RVR",
-      "condition": "used",
-      "price": 21998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mitsubishi OUTLANDER PLUG-IN HYBRID",
-      "vin": "JA4T5WA91SZ621268",
-      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/8cc72e2818b0.html",
-      "year": 2025,
-      "make": "Mitsubishi",
-      "model": "OUTLANDER PLUG-IN HYBRID",
-      "condition": "used",
-      "price": 45998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mitsubishi RVR",
-      "vin": "JA4AHUAU1SU601574",
-      "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/8c8f80279589.html",
-      "year": 2025,
-      "make": "Mitsubishi",
-      "model": "RVR",
-      "condition": "used",
-      "price": 21498.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Mitsubishi OUTLANDER",
       "vin": "JA4J4VA81SZ620259",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/used/7adaa5470453.html",
@@ -1049,7 +1058,7 @@
       "make": "Mitsubishi",
       "model": "OUTLANDER",
       "condition": "used",
-      "price": 32998.0,
+      "price": 31498.0,
       "price_currency": "CAD"
     },
     {
