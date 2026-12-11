@@ -1,6 +1,6 @@
 {
   "dealership": "Victoria Mitsubishi",
-  "generated_at": "2026-11-18T22:03:42",
+  "generated_at": "2026-12-10T18:17:14",
   "vehicle_count": 123,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -58,7 +58,7 @@
       "vin": "JA4AJVAW8TU603626",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/new/1354cfc029c4.html",
       "condition": "new",
-      "price": 35828.0,
+      "price": 35673.0,
       "price_currency": "CAD"
     },
     {
@@ -66,7 +66,7 @@
       "vin": "JA4T5WA90TZ608495",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/new/c310d0d1e01b.html",
       "condition": "new",
-      "price": 64598.0,
+      "price": 58808.0,
       "price_currency": "CAD"
     },
     {
@@ -74,7 +74,7 @@
       "vin": "JA4T5UA95TZ608125",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/new/66399757300e.html",
       "condition": "new",
-      "price": 50319.0,
+      "price": 46373.0,
       "price_currency": "CAD"
     },
     {
@@ -82,7 +82,7 @@
       "vin": "JA4T5VA96TZ608673",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/new/87e163bbcbda.html",
       "condition": "new",
-      "price": 61498.0,
+      "price": 57594.0,
       "price_currency": "CAD"
     },
     {
@@ -90,7 +90,7 @@
       "vin": "JA4ATUAA1TZ611417",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/new/99c128ecd9c7.html",
       "condition": "new",
-      "price": 32328.0,
+      "price": 31703.0,
       "price_currency": "CAD"
     },
     {
@@ -98,7 +98,7 @@
       "vin": "JA4ATVAA5TZ611829",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/new/1785f6415e45.html",
       "condition": "new",
-      "price": 35328.0,
+      "price": 35133.0,
       "price_currency": "CAD"
     },
     {
@@ -106,7 +106,7 @@
       "vin": "JA4AHUAU2TU605182",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/new/5941ae3a08d0.html",
       "condition": "new",
-      "price": 27328.0,
+      "price": 27673.0,
       "price_currency": "CAD"
     },
     {
@@ -114,7 +114,7 @@
       "vin": "JA4J4VAB4TZ613724",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/new/74b054b8b8d2.html",
       "condition": "new",
-      "price": 46146.0,
+      "price": 44444.0,
       "price_currency": "CAD"
     },
     {
@@ -122,7 +122,7 @@
       "vin": "JA4ATVAA4TZ617377",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/new/08a2e8c31669.html",
       "condition": "new",
-      "price": 41869.0,
+      "price": 41033.0,
       "price_currency": "CAD"
     },
     {
@@ -130,16 +130,14 @@
       "vin": "JA4ATVAA6TZ617137",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/new/690f0bfb2891.html",
       "condition": "new",
-      "price": 35459.0,
+      "price": 35433.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Mitsubishi2026 Outlander Plug-in Hybrid LE S-AWC",
-      "vin": "JA4T5VA98TZ617049",
+      "name": "New Inventory",
+      "vin": "JA4AHUAU3VU600785",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/new/330891b6ea28.html",
-      "condition": "new",
-      "price": 57829.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
       "name": "Mitsubishi2026 Outlander Plug-in Hybrid LE S-AWC",
@@ -442,7 +440,7 @@
       "vin": "JA4T5UA9XTZ622263",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/new/cc5009b11259.html",
       "condition": "new",
-      "price": 50143.0,
+      "price": 46673.0,
       "price_currency": "CAD"
     },
     {
@@ -458,7 +456,7 @@
       "vin": "JA4T5WA91TZ627122",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/new/9dce6af0b5bf.html",
       "condition": "new",
-      "price": 64583.0,
+      "price": 58808.0,
       "price_currency": "CAD"
     },
     {
@@ -706,16 +704,14 @@
       "vin": "JA4AJVAW4VU604484",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/new/bfe7cdde3abb.html",
       "condition": "new",
-      "price": 36704.0,
+      "price": 35260.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Mitsubishi2026 Outlander Plug-in Hybrid SEL S-AWC",
-      "vin": "JA4T5VA94TZ628775",
+      "name": "New Inventory",
+      "vin": "JA4AHUAU3VU600785",
       "url": "https://willyml1979-dotcom.github.io/victoria-mitsubishi-mirror/new/da4e04ffb84a.html",
-      "condition": "new",
-      "price": 60620.0,
-      "price_currency": "CAD"
+      "condition": "new"
     },
     {
       "name": "Mitsubishi2026 Outlander Plug-in Hybrid GT PREMIUM S-AWC",
